@@ -30,8 +30,8 @@ func main() {
 	futureValue := investmentAmount * math.Pow(1+expectedReturnRate/100, years)
 	futureRealValue := futureValue / math.Pow(1+inflationRate/100, years)
 
-	fmt.Println(futureValue)
-	fmt.Println(futureRealValue)
+	fmt.Println("Future Value: ", futureValue)
+	fmt.Println("Future Value (adjusted for inflation): ",futureRealValue)
 }
 
 // why do we use main: main is a package name that tells Go that this is the entry point of the program
