@@ -34,8 +34,13 @@ func main() {
 	// fmt.Println("Future Value (adjusted for inflation): ",futureRealValue)
 
 	// USing printf to format output
-	fmt.Printf(("Futture Value: %v\n"), futureValue)
-	fmt.Printf("Future Value (adjusted for inflation): %v\n", futureRealValue)
+	// fmt.Printf(("Futture Value: %.0f\n"), futureValue)
+	// fmt.Printf("Future Value (adjusted for inflation): %.0f\n", futureRealValue)
+
+	formattedFV := fmt.Sprintf("Future Value: %.0f\n", futureValue)
+	formattedRFV := fmt.Sprintf("Future Value (adjusted for inflation): %.0f\n", futureRealValue)
+
+	fmt.Print(formattedFV, formattedRFV)
 }
 
 // why do we use main: main is a package name that tells Go that this is the entry point of the program
