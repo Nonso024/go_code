@@ -15,13 +15,16 @@ func main() {
 	expectedReturnRate := 5.5
 	
 
-	fmt.Print("Enter your Investement amount: ")
+	// fmt.Print("Enter your Investement amount: ")
+	outputText("Enter your Investement amount: ")
 	fmt.Scan(&investmentAmount) 
 
-	fmt.Print("What's the return rate? ")
+	// fmt.Print("What's the return rate? ")
+	outputText("What's the return rate? ")
 	fmt.Scan(&expectedReturnRate) 
 
-	fmt.Print("How many years will this investment last for? ")
+	// fmt.Print("How many years will this investment last for? ")
+	outputText("How many years will this investment last for? ")
 	fmt.Scan(&years) 
 
 
@@ -43,4 +46,8 @@ func main() {
 	fmt.Print(formattedFV, formattedRFV)
 }
 
+
+func outputText(text string) {
+	fmt.Print(text)
+}
 // why do we use main: main is a package name that tells Go that this is the entry point of the program
